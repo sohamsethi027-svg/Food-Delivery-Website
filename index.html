@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuickBite - Responsive Food Delivery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-container">
+      <div class="brand-logo">
+        <span class="logo-icon" aria-hidden="true">&#127828;</span>
+        <span class="logo-text">Quick<span class="logo-accent">Bite</span></span>
+      </div>
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#restaurants" class="nav-link">Restaurants</a></li>
+          <li><a href="#offers" class="nav-link">Offers</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="login-btn">Login</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="promo-banner" id="offers">
+      <div class="banner-content">
+        <span class="banner-tag">HOT DEALS &amp; LIGHTNING-FAST DELIVERY</span>
+        <h1 class="banner-heading">Discover the Best Restaurants Near You</h1>
+        <p class="banner-subtitle">
+          Craving wood-fired pizza, spicy biryani, or fresh sushi? Browse top-rated local kitchens with exclusive discounts delivered straight to your doorstep.
+        </p>
+        <a href="#restaurants" class="explore-btn">Explore Restaurants</a>
+      </div>
+    </section>
+
+    <section class="restaurants-section" id="restaurants">
+      <div class="section-container">
+        <div class="section-header">
+          <h2 class="section-heading">Top Restaurants Near You</h2>
+          <p class="section-count">Showing 6 curated restaurants open for delivery</p>
+        </div>
+
+        <div class="restaurant-grid">
+          <article class="restaurant-card">
+            <div class="card-media">
+              <img
+                src="https://images.unsplash.com/photo-1742599361498-79824d24e355?auto=format&fit=crop&w=800&q=80"
+                alt="Spice Route Kitchen Indian curry bowls"
+                class="card-image"
+              >
+              <span class="offer-badge offer-discount">20% OFF</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3 class="restaurant-name">Spice Route Kitchen</h3>
+                <span class="rating-badge"><span class="rating-star">&#9733;</span> 4.9</span>
+              </div>
+              <p class="food-category">Indian &bull; North Indian &bull; Tandoori</p>
+              <div class="card-meta">
+                <span class="delivery-time">&#128339; 25&ndash;30 mins</span>
+                <span class="meta-dot" aria-hidden="true">&bull;</span>
+                <span class="min-order">Min. Order: $12</span>
+              </div>
+              <button type="button" class="menu-btn">View Menu</button>
+            </div>
+          </article>
+
+          <article class="restaurant-card">
+            <div class="card-media">
+              <img
+                src="https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?auto=format&fit=crop&w=800&q=80"
+                alt="Napoli Woodfire Pizzeria margherita pizza"
+                class="card-image"
+              >
+              <span class="offer-badge offer-free">Free Delivery</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3 class="restaurant-name">Napoli Woodfire Pizzeria</h3>
+                <span class="rating-badge"><span class="rating-star">&#9733;</span> 4.7</span>
+              </div>
+              <p class="food-category">Italian &bull; Woodfire Pizza &bull; Pasta</p>
+              <div class="card-meta">
+                <span class="delivery-time">&#128339; 30&ndash;35 mins</span>
+                <span class="meta-dot" aria-hidden="true">&bull;</span>
+                <span class="min-order">Min. Order: $15</span>
+              </div>
+              <button type="button" class="menu-btn">View Menu</button>
+            </div>
+          </article>
+
+          <article class="restaurant-card">
+            <div class="card-media">
+              <img
+                src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=800&q=80"
+                alt="Golden Dragon Wok steamed dim sum dumplings"
+                class="card-image"
+              >
+              <span class="offer-badge offer-discount">15% OFF</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3 class="restaurant-name">Golden Dragon Wok</h3>
+                <span class="rating-badge"><span class="rating-star">&#9733;</span> 4.6</span>
+              </div>
+              <p class="food-category">Chinese &bull; Dim Sum &bull; Schezwan</p>
+              <div class="card-meta">
+                <span class="delivery-time">&#128339; 20&ndash;25 mins</span>
+                <span class="meta-dot" aria-hidden="true">&bull;</span>
+                <span class="min-order">Min. Order: $10</span>
+              </div>
+              <button type="button" class="menu-btn">View Menu</button>
+            </div>
+          </article>
+
+          <article class="restaurant-card">
+            <div class="card-media">
+              <img
+                src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80"
+                alt="Urban Smash Burgers double cheeseburger"
+                class="card-image"
+              >
+              <span class="offer-badge offer-discount">Buy 1 Get 1</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3 class="restaurant-name">Urban Smash Burgers</h3>
+                <span class="rating-badge"><span class="rating-star">&#9733;</span> 4.8</span>
+              </div>
+              <p class="food-category">Fast Food &bull; Gourmet Burgers &bull; Fries</p>
+              <div class="card-meta">
+                <span class="delivery-time">&#128339; 15&ndash;20 mins</span>
+                <span class="meta-dot" aria-hidden="true">&bull;</span>
+                <span class="min-order">Min. Order: $8</span>
+              </div>
+              <button type="button" class="menu-btn">View Menu</button>
+            </div>
+          </article>
+
+          <article class="restaurant-card">
+            <div class="card-media">
+              <img
+                src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=800&q=80"
+                alt="Sakura Sushi & Ramen salmon sushi rolls"
+                class="card-image"
+              >
+              <span class="offer-badge offer-free">Free Delivery</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3 class="restaurant-name">Sakura Sushi &amp; Ramen</h3>
+                <span class="rating-badge"><span class="rating-star">&#9733;</span> 4.9</span>
+              </div>
+              <p class="food-category">Japanese &bull; Sushi Rolls &bull; Ramen</p>
+              <div class="card-meta">
+                <span class="delivery-time">&#128339; 35&ndash;40 mins</span>
+                <span class="meta-dot" aria-hidden="true">&bull;</span>
+                <span class="min-order">Min. Order: $18</span>
+              </div>
+              <button type="button" class="menu-btn">View Menu</button>
+            </div>
+          </article>
+
+          <article class="restaurant-card">
+            <div class="card-media">
+              <img
+                src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=800&q=80"
+                alt="El Fuego Taqueria street tacos"
+                class="card-image"
+              >
+              <span class="offer-badge offer-discount">25% OFF</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3 class="restaurant-name">El Fuego Taqueria</h3>
+                <span class="rating-badge"><span class="rating-star">&#9733;</span> 4.5</span>
+              </div>
+              <p class="food-category">Mexican &bull; Street Tacos &bull; Burritos</p>
+              <div class="card-meta">
+                <span class="delivery-time">&#128339; 20&ndash;30 mins</span>
+                <span class="meta-dot" aria-hidden="true">&bull;</span>
+                <span class="min-order">Min. Order: $10</span>
+              </div>
+              <button type="button" class="menu-btn">View Menu</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <p class="footer-brand">Quick<span class="logo-accent">Bite</span> Food Delivery</p>
+    <p class="footer-info">Delivering happiness from your favorite neighborhood kitchens. Support: help@quickbite.demo</p>
+  </footer>
+</body>
+</html>
